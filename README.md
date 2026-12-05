@@ -1,40 +1,109 @@
-<h3 align="center">🚀 About Me</h3>
 
-<img align="right" width="300" src="./ascii-art-2026-11-11-11-46-20.png" alt="ASCII Art" />
+<div align="center">
 
-**Gathan**, here — an Informatics Engineering student at **Politeknik Negeri Jember** focused on full-stack web, cross-platform mobile, and 2D game development.
+<h1>Hey, I'm Gathan! 👋</h1>
 
-I enjoy building scalable web applications, mobile apps, and 2D pixel-art games with custom GLSL shaders under **mie ayam studio**.
+<p>
+  <strong>Informatics Engineering Student</strong> · Developer · Creative Thinker
+</p>
 
-My goal is simple: write clean code, craft responsive user experiences, and build software that leaves an impact.
+<img src="https://img.shields.io/badge/Politeknik_Negeri_Jember-Informatics_Engineering-2ea44f?style=flat-square" alt="Education">
 
-<br clear="right"/>
+</div>
+
+<br>
+
+<h2>🚀 About Me</h2>
+
+<table width="100%" border="0">
+<tr>
+<td width="58%" valign="middle">
+
+<h3>Building Ideas Into Reality.</h3>
+
+<p>
+I'm <strong>Gathan</strong>, an Informatics Engineering student at <strong>Politeknik Negeri Jember</strong> with a passion for exploring technology and creating meaningful digital experiences.
+</p>
+
+<p>
+I enjoy turning ideas into functional applications, experimenting with different technologies, and continuously improving my development skills.
+</p>
+
+<p>
+My main interests revolve around:
+</p>
+
+<ul>
+<li>🌐 <strong>Full-Stack Development</strong> — Building modern and responsive web applications.</li>
+<li>📱 <strong>Mobile Development</strong> — Creating cross-platform mobile experiences.</li>
+<li>🎮 <strong>Game Development</strong> — Exploring interactive experiences through 2D games.</li>
+</ul>
+
+<p>
+I believe great software is not just about writing code, but also about solving problems and creating experiences that matter.
+</p>
+
+</td>
+<td width="42%" align="center" valign="middle">
+
+<img src="./ascii-art-2026-11-11-11-46-20.png" width="100%" alt="Gathan ASCII Art">
+
+</td>
+</tr>
+</table>
+
+<br>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/WEB_DEVELOPMENT-Developer-blue?style=flat-square" alt="Web Development">
+<img src="https://img.shields.io/badge/MOBILE_DEVELOPMENT-Creator-green?style=flat-square" alt="Mobile Development">
+<img src="https://img.shields.io/badge/GAME_DEVELOPMENT-Explorer-purple?style=flat-square" alt="Game Development">
+
+</div>
 
 ---
 
-<h3 align="center">🤝 Connect</h3>
+<h2 align="center">🤝 Connect With Me</h2>
 
 <p align="center">
-  <a href="https://github.com/ImGathan" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="42" />
+  <a href="https://github.com/ImGathan">
+    <img src="https://skillicons.dev/icons?i=github" width="45" alt="GitHub">
   </a>
-  &nbsp;&nbsp;
-  <a href="https://linkedin.com/in/gathan-fairuz-izzuddin-894aaa405/" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="42" />
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://linkedin.com/in/gathan-fairuz-izzuddin-894aaa405/">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="45" alt="LinkedIn">
   </a>
-  &nbsp;&nbsp;
+  &nbsp;&nbsp;&nbsp;
   <a href="mailto:gathanfairuz23@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail" alt="Gmail" width="42" />
+    <img src="https://skillicons.dev/icons?i=gmail" width="45" alt="Gmail">
   </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ImGathan">GitHub</a>
+  &nbsp; · &nbsp;
+  <a href="https://linkedin.com/in/gathan-fairuz-izzuddin-894aaa405/">LinkedIn</a>
+  &nbsp; · &nbsp;
+  <a href="mailto:gathanfairuz23@gmail.com">Email</a>
 </p>
 
 ---
 
-<h3 align="center">💻 Tech Stack</h3>
+<h2 align="center">💻 Tech Stack & Tools</h2>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=godot,react,laravel,php,js,ts,tailwind,bootstrap,html,css,mysql,supabase&perline=12" alt="Tech Stack Row 1" />
+  <strong>Technologies I Work With</strong>
 </p>
+
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,figma,vercel,linux&perline=7" alt="Tech Stack Row 2" />
+  <img src="https://skillicons.dev/icons?i=godot,react,laravel,php,js,ts,tailwind,bootstrap,html,css,mysql,supabase,python,git,github,vscode,figma,vercel&perline=12&size=56" alt="Tech Stack">
 </p>
+
+<br>
+
+<div align="center">
+
+<i>Always learning. Always building. Always exploring.</i>
+
+</div>
