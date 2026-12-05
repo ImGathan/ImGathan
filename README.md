@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="./Welcome to My Pixel Profile.png" width="100%" alt="Welcome to My Profile">
-</div>
-
 <br>
 <div align="center">
 
